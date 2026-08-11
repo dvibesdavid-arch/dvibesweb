@@ -1,0 +1,58 @@
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="gold.css">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>        
+    
+</head>
+    
+
+<body>
+  <!--NAVBAR-->
+  <nav class="navbar">
+    <img src="logo.png" alt="my logo" width="70px" height="70px">
+        <h2 class="logo">D-TECH HUB</h2>
+    <ul class="nav-links">
+        <li><a href="goald.html">Home</a></li><br>
+        <li><a href="products.html">Products</a></li> <br>
+        <li><a href="about.html">About</a></li><br>
+        <li><a href="services.html">Services</a></li><br>
+        <li><a href="contact.html">Contact</a></li><br>
+     </ul>
+  </nav>    
+<br><br>
+<section class="contact">
+ <h2 style="text-align: center;">Contact Us</h2>
+ <p><strong>Phone:</strong> +234 8102641389</p>
+ <p><strong>Email:</strong> D-TECH HUB@gmail.com</p>
+ <p><strong>Address:</strong> Lagos, Nigeria</p>
+ <form> 
+    <input type="text" placeholder="Your Name"><br><br>
+    <input type="email" placeholder="Your Email"><br><br>
+    <textarea placeholder="Message"></textarea><br><br>
+    <button type="submit">Send Messages</button>
+ </form>   
+</section>
+<script>
+  const form = document.querySelector("form");
+
+  form.addEventListener("submit", function(e) {
+    e.preventDefault();
+    
+    alert("Message Sent Successfully");
+    form.reset();
+  });
+
+
+</script>
+
+<script src="gold.js"></script>
+</body>
+</html>
+
+
+
+
+</head>

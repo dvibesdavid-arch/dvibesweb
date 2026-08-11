@@ -1,0 +1,272 @@
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: rgba(0, 0, 0, 0.85); /* dark transparent */
+    backdrop-filter: blur(6px); /* glass effect */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+    position: relative;
+    transition: 0.3s;
+}
+
+
+.nav-links li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: #0a66ff;
+    transition: 0.3s;
+}
+.nav-links li a::after {
+    width:100%
+}
+
+
+.nav-links li a:hover {
+    color: #0a66ff;
+}
+
+
+body {
+    font-family: Arial;
+}
+.product {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.product {
+    background: silver;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.product img {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
+.product h3 {
+    font-size: 18px;
+    margin: 10px 0;
+    color: #222;
+}
+.product p {
+    font-size: 16px;
+    font-weight: bold;
+    color: #0a84ff;
+    margin-bottom: 10px;
+}
+.product button {
+    background: #0a84ff;
+    color: white;
+    border: none;
+    padding:10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s; 
+}
+.product button:hover {
+    background: #0066cc;
+}
+html {
+    scroll-behavior: smooth;
+}
+.badge {
+    background: red;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 5PX;
+    font-size: 12px;
+}
+/* contact */
+body {
+    background: #eee;
+}
+
+.contact {
+    background: #111827;
+    color: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 80%;
+    margin: auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+.contact form {
+    display: flex;
+    flex-direction: column;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(5px);
+}
+.contact h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 32px;
+    color: #00bcd4;
+}
+.contact input, .contact textarea {
+    margin-bottom: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: #1f2937;
+    color: white;
+    font-size: 16px;
+}
+.contact input::placeholder,.contact textarea::placeholder {
+    color: #9ca3af;
+}
+.contact button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #00bcd4;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contact button:hover {
+    background: #0097a7;
+    transform: scale(1.03);
+}
+
+/* Page  Header */
+.page-header {
+    background: linear-gradient(135deg, #2c3e50 0%, #1a2530 100%);
+    color: white;
+    padding: 70px 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.page-header p {
+    font-size: 18px;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.about-content {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.about-section {
+    margin-bottom: 60px;
+}
+
+.about-section h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 32px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.about-section p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+    color: white;
+    padding: 14px 32px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #2980b9 0%, #3498db 100%);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #3498db;
+    color: #3498db;
+}
+
+.btn-outline:hover {
+    background: #3498db;
+    color: white;
+}
+
+body {
+   background-image: url("website\ img.png");
+   text-decoration: none;
+   color: white;
+}
+nav a:hover{
+    color: #00bcd4;
+    transition: 0.3s;
+}
+button{
+    transition: 0.3s ease;
+}
+button:hover{
+    transform: scale(1.02);
+}
+.contact{
+    max-width: 700px;
+    margin: auto;
+}

@@ -1,0 +1,155 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="gold.css">
+</head>
+<body>
+    <!--NAVBAR-->
+ <nav class="navbar">
+    <img src="logo.png" alt="my logo" width="70px" height="70px">
+        <h2 class="logo">D-TECH HUB</h2>
+    <ul class="nav-links">
+        <li><a href="goald.html">Home</a></li><br>
+        <li><a href="products.html">Products</a></li> <br>
+        <li><a href="about.html">About</a></li><br>
+        <li><a href="services.html">Services</a></li><br>
+        <li><a href="contact.html">Contact</a></li><br>
+     </ul>
+
+  </nav>    
+   <!--SEARCH-->
+   <input type="text" id="search"
+   placeholder="Search products..."
+   onkeyup="searchItems()">
+
+   
+
+<h2> PHONES</h2>
+<div class="product">
+    <h3>Iphone</h3>
+    <img src="iphone-17-colors.png" alt="Iphone">
+    <p>Price: $500</p>
+    <button onclick="addToCart('Iphone')">Add to Cart</button>
+</div>
+<div class="product">
+    <h3>infinix</h3>
+    <img src="infinix-hot-50-pro-plus.webp" alt="infinix" width="150">
+    <p>Price: $300</p>
+    <button onclick="addToCart('infinix')">Add to Cart</button>
+</div>
+<div class="product">
+    <h3>NOTE-60</h3>
+    <img src="NOTE_60_EDGE.png" alt="NOTE_60_EDGE" width="150">
+    <p>Price: $150</p>
+    <button onclick="addToCart('NOTE 60')">Add to Cart</button>
+</div>    
+
+</div>
+<div class="product">
+    <h3>Lenovo</h3>
+
+    <img src="Lenovo_Phones.jpg" alt="Lenovo" width="150">
+    <p>Price $250</p>
+    <button onclick="addToCart('Lenovo')">Add to Cart</button>
+</div>
+<div class="product">
+    <h3>TECNO-</h3>
+    <img src="TECNO-Price-List-Ghana-Cetech.png" alt="Tecno" width="150">
+    <p>Price $350</p>
+    <button onclick="addToCart('Tecno')">Add to Cart</button>
+</div>
+<div class="product">
+     <h3>samsung</h3>
+     <img src="samsung.jpg" alt="samsung" width="150">
+     <p>Price $450</p>
+     <button onclick="addToCart('samsung')">Add to Cart</button>
+    </div>
+    <div class="product">
+        <h3>Samsung</h3>
+        <img src="samsung s21 ultra 5G.jpeg" alt="samsung" width="150">
+        <p>$500</p>
+        <button onclick="addToCart('samsung')">Add to Cart</button>
+    </div>
+   <div class="product">
+        <h3>Oneplus</h3>
+        <img src="oneplus-16pro.jpg" alt="Oneplus" width="150">
+        <p>$370</p>
+        <button onclick="addToCart('Oneplus')">Add to Cart</button>
+    </div>   
+    
+    <h2>LAPTOPS</h2>
+    <div class="product">
+         <h3>OmniBook7</h3>
+         <img src="OmniBook7-Flip16-GS-573x430.png" width="400">
+         <p>Price $1250</p>
+         <button onclick="addToCart('omnibook')">Add to Cart </button>
+     </div>
+     <div class="product">
+         <h3>Dell</h3>
+         <img src="Dell-featured-image.jpg" width="400">
+         <p>Price $1250</p>
+         <button onclick="addToCart('Dell')">Add to Cart </button>
+         <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=500" alt="">
+     </div>
+     <div class="product">
+         <h3>Samsung</h3>
+         <img src="Pro_16_Graphite.jpg" width="400">
+         <button onclick="addToCart('samsung')">Add to Cart</button>
+         <p>Price: $1300</p>
+     </div>
+         <h2>ACCESORIES</h2>
+         <div class="product">
+         <h3>Charger</h3>
+         <img src="Phone-Charger-2-Pack-20w-Charging-Cable-USB-C-type-Wall-Charger-PD-Power-Adapter-Compatible-Phone-12-pro-max-11-X-8-8-Plus-7-7-Plus-6-6S-6-Plus-5S-SE_636f1b61-6894-47ca-b613-2e0b95355e76.c9c2761f73e00d32ee5bcf4eb31759d9.jpeg" width="400">
+         <button onclick="addToCart('Charger')">Add to Cart</button>
+         <p>Price: $150</p>
+      </div>
+      <div class="product">
+         <h3>Powerbanks</h3>
+         <img src="powerbanks.png" width="250">
+         <button onclick="addToCart('Powerbank')">Add to Cart</button>
+         <p>Price: $200</p>
+      </div>
+      <div class="product">
+          <h3>Gamepads</h3>
+          <img src="set-gamepads-play-consoles-pc-video-games-such-as-sony-playstation-microsoft-xbox-series-others-realistic-kiev-236280374.jpg" width="250">
+          <button onclick="addToCart('Gamepads')">Add to Cart</button>
+          <p>Price: $200</p>
+      </div>
+    <div class="product">
+      <h3>Smartwatch</h3>
+      <img src="smart-watch.jpg" width="250">
+      <button onclick="addToCart('Smartwatch')">Add to Cart</button>
+      <p>Price: $150</p>
+    </div>  
+      
+      <script>
+        function addToCart(product) {
+            alert(product +" added  to cart!");
+        }
+    
+        function searchItems(){
+            let input =addToCartdocument.getElementById("search").value.toLowerCase();
+            let items = document.querySelectorAll(".product");
+    
+            items.forEach(item=> {
+                let text =item.innerText.toLowerCase();
+                item.style.display = text.includes(input) ?"block" : "none";
+            });
+        }
+    
+    
+    </script>
+
+
+    
+
+    <script src="gold.js"></script>
+    
+    
+    
+</body>
+</html>
